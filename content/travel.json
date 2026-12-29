@@ -4,169 +4,185 @@
     "country": "Poland",
     "startDate": "2026-03-08",
     "endDate": "2026-03-08",
-    "lat": 52.2297,
-    "lng": 21.0122,
+    "destinationType": [
+      "Day Trip",
+      "Tourism"
+    ],
+    "notes": "This is the famous Old Town of Warsaw. Sabse pehle gaye the Bhati ke saath, abhi last weekend (May 01) cycling karke gaya phir se. Bahut hi zyada mazza aaya. Bahut classic jagah hai, typical Europe.",
     "image": "assets/travel/warsaw0326/card.jpg",
     "pin": "rynek Starego Miasta 18, 00-272 Warsaw, Poland",
-    "destinationType": ["Day Trip", "Tourism"],
-    "notes": "This is the famous Old Town of Warsaw. Sabse pehle gaye the Bhati ke saath, abhi last weekend (May 01) cycling karke gaya phir se. Bahut hi zyada mazza aaya. Bahut classic jagah hai, typical Europe.",
-    "gallery": [],
-    "link": ""
+    "lat": 52.2297,
+    "lng": 21.0122
   },
   {
     "city": "Sopot",
     "country": "Poland",
     "startDate": "2026-05-12",
     "endDate": "2026-05-15",
-    "lat": 54.4416,
-    "lng": 18.5601,
+    "destinationType": [
+      "Scientific Conference",
+      "Tourism"
+    ],
     "image": "assets/travel/sopot0526/card.jpg",
     "pin": "Sopot, Pomeranian Voivodeship, Poland",
-    "destinationType": ["Scientific Conference", "Tourism"],
-    "notes": "",
-    "gallery": [],
-    "link": ""
+    "lat": 54.4416,
+    "lng": 18.5601
   },
   {
     "city": "Gdasnk",
     "country": "Poland",
     "startDate": "2026-05-12",
     "endDate": "2026-05-15",
-    "lat": 54.352,
-    "lng": 18.6466,
+    "destinationType": [
+      "Scientific Conference",
+      "Tourism"
+    ],
     "image": "assets/travel/gdansk0526/card.jpg",
     "pin": "Gdansk, Pomeranian Voivodeship, Poland",
-    "destinationType": ["Scientific Conference", "Tourism"],
-    "notes": "",
-    "gallery": [],
-    "link": ""
+    "lat": 54.352,
+    "lng": 18.6466
   },
   {
     "city": "Helsinki",
     "country": "Finland",
     "startDate": "2026-06-14",
     "endDate": "2026-06-21",
-    "lat": 60.1699,
-    "lng": 24.9384,
+    "destinationType": [
+      "Scientific Conference",
+      "Tourism"
+    ],
     "image": "assets/travel/helsinki0626/card.jpg",
     "pin": "Helsinki, South Finland, Finland",
-    "destinationType": ["Scientific Conference", "Tourism"],
-    "notes": "",
-    "gallery": [],
-    "link": ""
+    "lat": 60.1699,
+    "lng": 24.9384
   },
   {
     "city": "Torun",
     "country": "Poland",
     "startDate": "2026-06-22",
     "endDate": "2026-06-28",
-    "lat": 53.0138,
-    "lng": 18.5984,
+    "destinationType": [
+      "Scientific Conference",
+      "Tourism"
+    ],
     "image": "assets/travel/torun0626/card.jpg",
     "pin": "Town Square - Old Town",
-    "destinationType": ["Scientific Conference", "Tourism"],
-    "notes": "",
-    "gallery": [],
-    "link": ""
+    "lat": 53.0138,
+    "lng": 18.5984
   },
   {
     "city": "Gdasnk",
     "country": "Poland",
     "startDate": "2026-07-01",
     "endDate": "2026-07-08",
-    "lat": 54.352,
-    "lng": 18.6466,
+    "destinationType": [
+      "Scientific Conference"
+    ],
+    "notes": "PQC 2026 school organized by Horodecki parivaar. Bahut hi mazedaar experience raha. \n\n[https://klar.ug.edu.pl/pqchips-2026/](https://klar.ug.edu.pl/pqchips-2026/)",
     "image": "assets/travel/gdansk0726/card.jpg",
     "pin": "Gdansk University of Technology",
-    "destinationType": ["Scientific Conference"],
-    "notes": "PQC 2026 school organized by Horodecki parivaar. Bahut hi mazedaar experience raha. \n\n[https://klar.ug.edu.pl/pqchips-2026/](https://klar.ug.edu.pl/pqchips-2026/)",
-    "gallery": [],
-    "link": "https://klar.ug.edu.pl/pqchips-2026/"
+    "link": "https://klar.ug.edu.pl/pqchips-2026/",
+    "lat": 54.352,
+    "lng": 18.6466
   },
   {
     "city": "Jiufen / New Taipei",
     "country": "Taiwan",
     "startDate": "2026-02-10",
     "endDate": "2026-02-12",
-    "lat": 25.1094,
-    "lng": 121.8451,
+    "destinationType": [
+      "Tourism"
+    ],
     "image": "assets/travel/jiufen0226/card.jpg",
-    "destinationType": ["Tourism"],
-    "gallery": []
+    "lat": 25.1094,
+    "lng": 121.8451
   },
   {
     "city": "Prague",
     "country": "Czechia",
     "startDate": "2026-08-16",
     "endDate": "2026-08-23",
-    "lat": 50.0755,
-    "lng": 14.4378,
+    "destinationType": [
+      "Scientific Conference",
+      "Tourism"
+    ],
+    "notes": "Is baar European Few Body Physics 2026 organize kiya tha, Czech Academy of Sciences ne Prague mein. A city from dreams.",
     "image": "assets/travel/prague0826/card.jpg",
     "pin": "Prague, Czechia",
-    "destinationType": ["Scientific Conference", "Tourism"],
-    "notes": "Is baar European Few Body Physics 2026 organize kiya tha, Czech Academy of Sciences ne Prague mein. A city from dreams.",
-    "gallery": [],
-    "link": ""
+    "lat": 50.0755,
+    "lng": 14.4378
   },
   {
     "city": "Vienna",
     "country": "Austria",
     "startDate": "2026-08-23",
     "endDate": "2026-08-29",
-    "lat": 48.2082,
-    "lng": 16.3738,
+    "destinationType": [
+      "Scientific Conference",
+      "Tourism"
+    ],
+    "notes": "YQIS 2026 was organized by TU Wien in Vienna.",
     "image": "assets/travel/vienna0826/card.jpg",
     "pin": "Vienna, Austria",
-    "destinationType": ["Scientific Conference", "Tourism"],
-    "notes": "YQIS 2026 was organized by TU Wien in Vienna.",
-    "gallery": [],
-    "link": ""
+    "lat": 48.2082,
+    "lng": 16.3738
   },
   {
     "city": "Zakopane",
     "country": "Poland",
     "startDate": "2026-09-03",
     "endDate": "2026-09-06",
-    "lat": 49.2992,
-    "lng": 19.9496,
+    "destinationType": [
+      "Tourism"
+    ],
     "image": "assets/travel/zakopane0926/card.jpg",
     "pin": "Zakopane, Lesser Poland Voivodeship, Poland",
-    "destinationType": ["Tourism"],
-    "notes": "",
-    "gallery": [],
-    "link": ""
+    "lat": 49.2992,
+    "lng": 19.9496
   },
   {
     "city": "Łódź",
     "country": "Poland",
     "startDate": "2026-09-19",
     "endDate": "2026-09-20",
-    "lat": 51.7592,
-    "lng": 19.456,
+    "destinationType": [
+      "Tourism"
+    ],
     "image": "assets/travel/lodz0926/card.jpg",
     "pin": "Lodz, Lodz Voivodeship, Poland",
-    "destinationType": ["Tourism"],
-    "notes": "",
-    "gallery": [],
-    "link": ""
+    "lat": 51.7592,
+    "lng": 19.456
   },
   {
     "city": "Stockholm",
     "country": "Sweden",
     "startDate": "2026-10-09",
     "endDate": "2026-10-27",
-    "lat": 59.3293,
-    "lng": 18.0686,
+    "destinationType": [
+      "Scientific Conference",
+      "Tourism"
+    ],
     "image": "assets/travel/stockholm1026/card.jpg",
-    "pin": "Stockholms universitet",
-    "destinationType": ["Scientific Conference", "Tourism"],
-    "notes": "",
     "gallery": [
       "assets/travel/stockholm1026/PXL_20261017_103147564~2.jpg",
       "assets/travel/stockholm1026/PXL_20261017_103237189~2.jpg",
       "assets/travel/stockholm1026/PXL_20261017_105046266.jpg",
       "assets/travel/stockholm1026/PXL_20261017_112923227~2.jpg"
     ],
-    "link": ""
+    "pin": "Stockholms universitet",
+    "lat": 59.3293,
+    "lng": 18.0686
+  },
+  {
+    "city": "Montreal",
+    "country": "Canada",
+    "startDate": "2026-11-26",
+    "endDate": "2027-01-17",
+    "destinationType": [
+      "Tourism",
+      "Multiple Visits"
+    ],
+    "pin": "Montreal",
+    "link": "https://www.google.com/maps/place/Montreal,+QC/@45.5593046,-73.8766784,11z/data=!3m1!4b1!4m6!3m5!1s0x4cc91a541c64b70d:0x654e3138211fefef!8m2!3d45.5018869!4d-73.5673919!16zL20vMDUycDc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
   }
 ]
