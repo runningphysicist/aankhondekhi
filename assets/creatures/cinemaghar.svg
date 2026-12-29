@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+  <g stroke="#2b2a45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 146h172" fill="none" opacity=".35"/>
+    <!-- tail and body -->
+    <path d="M122 140q44 4 40-34-2-14-12-10-6 4 2 12 6 22-30 18z" fill="#f0a04b"/>
+    <path d="M56 146q-6-60 44-60t44 60z" fill="#f0a04b"/>
+    <!-- head -->
+    <path d="M58 62L56 12l30 22q14-4 28 0l30-22-2 50q6 38-42 38T58 62z" fill="#f0a04b"/>
+    <path d="M64 27l2 19 12-8zM136 27l-2 19-12-8z" fill="#f7c0b0" stroke="none"/>
+    <path d="M100 32v12M88 34l3 9M112 34l-3 9" fill="none" stroke="#c96f22"/>
+    <ellipse cx="100" cy="82" rx="22" ry="15" fill="#fff3df" stroke="none"/>
+    <!-- 3D glasses -->
+    <path d="M58 54h84v20q-20 8-34-2-8-8-16 0-14 10-34 2z" fill="#fff"/>
+    <path d="M65 59h24v11q-12 5-24 0z" fill="#e85d5d"/>
+    <path d="M111 59h24v11q-12 5-24 0z" fill="#4aa3df"/>
+    <path d="M95 78h10l-5 6z" fill="#e2737f"/>
+    <path d="M100 84q-4 8-11 4M100 84q4 8 11 4" fill="none"/>
+    <path d="M70 80l-28-4M70 88l-26 4M130 80l28-4M130 88l26 4" fill="none" stroke-width="2"/>
+    <!-- popcorn -->
+    <g fill="#ffe7a0">
+      <circle cx="84" cy="107" r="8"/>
+      <circle cx="96" cy="103" r="9"/>
+      <circle cx="109" cy="105" r="9"/>
+      <circle cx="119" cy="110" r="7"/>
+    </g>
+    <path d="M74 112h52l-7 36H81z" fill="#fff"/>
+    <path d="M84 113l3 34h8l-1-34zM106 113l-1 34h8l3-34z" fill="#d94b4b" stroke="none"/>
+    <path d="M74 112h52l-7 36H81z" fill="none"/>
+    <!-- paws -->
+    <ellipse cx="74" cy="128" rx="11" ry="9" fill="#f0a04b"/>
+    <ellipse cx="126" cy="128" rx="11" ry="9" fill="#f0a04b"/>
+  </g>
+</svg>

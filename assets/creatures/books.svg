@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+  <g stroke="#3b2b22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 146h172" fill="none" opacity=".35"/>
+    <!-- body with ear tufts -->
+    <path d="M58 62L54 14l26 18q20-8 40 0l26-18-4 48q10 18 8 40-6 36-50 36t-50-36q-2-22 8-40z" fill="#a9744f"/>
+    <ellipse cx="100" cy="108" rx="30" ry="28" fill="#f3ddb3"/>
+    <!-- eyes and glasses -->
+    <circle cx="81" cy="62" r="20" fill="#fff"/>
+    <circle cx="119" cy="62" r="20" fill="#fff"/>
+    <path d="M99 60q1-3 2 0M61 60l-8-4M139 60l8-4" fill="none"/>
+    <path d="M92 76l8 14 8-14q-8-5-16 0z" fill="#f2b134"/>
+    <!-- open book -->
+    <path d="M42 102q32-12 58 6 26-18 58-6v40q-32-10-58 6-26-16-58-6z" fill="#146b70"/>
+    <path d="M48 98q30-10 52 10 22-20 52-10v36q-30-8-52 7-22-15-52-7z" fill="#fffaf0"/>
+    <path d="M100 108v33M60 110q15-3 29 5M60 121q15-3 29 5M140 110q-15-3-29 5M140 121q-15-3-29 5" fill="none" stroke-width="2" opacity=".6"/>
+    <!-- wings holding the book -->
+    <path d="M54 80q-24 24-8 46 12-4 10-18zM146 80q24 24 8 46-12-4-10-18z" fill="#8a5a3a"/>
+  </g>
+  <g fill="#3b2b22">
+    <circle cx="83" cy="66" r="7"/>
+    <circle cx="117" cy="66" r="7"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="86" cy="63" r="2.5"/>
+    <circle cx="120" cy="63" r="2.5"/>
+  </g>
+</svg>

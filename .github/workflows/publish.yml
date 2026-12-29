@@ -1,0 +1,48 @@
+name: Publish website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # the newest version, in case several saves are queued
+
+      - name: Prepare photos and map coordinates
+        run: |
+          command -v convert || (sudo apt-get update && sudo apt-get install -y imagemagick)
+          python3 update_photos.py
+
+      - name: Save the changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/travel.json assets/travel
+          if ! git diff --cached --quiet; then
+            git commit -m "Prepare travel photos and coordinates"
+            git push || echo "A newer change arrived; the next run will save this."
+          fi
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v5

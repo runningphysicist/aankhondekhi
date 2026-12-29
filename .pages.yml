@@ -1,0 +1,37 @@
+# Forms for the online editor at https://app.pagescms.org
+media:
+  input: assets/travel
+  output: assets/travel
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+
+content:
+  - name: travel
+    label: Travel
+    type: file
+    path: content/travel.json
+    format: json
+    list: true
+    # Every key in travel.json must be listed here, or saving removes it.
+    fields:
+      - { name: city, label: City, type: string, required: true }
+      - { name: country, label: Country, type: string, required: true }
+      - { name: startDate, label: From, type: date, required: true }
+      - { name: endDate, label: To, type: date, description: Leave empty for a day trip. }
+      - name: destinationType
+        label: Type of trip
+        type: select
+        options:
+          multiple: true
+          values: [Day Trip, Tourism, Scientific Conference, Multiple Visits]
+      - { name: notes, label: Notes, type: text }
+      - { name: image, label: Card photo, type: image }
+      - name: gallery
+        label: More photos
+        type: image
+        options:
+          multiple: true
+      - { name: pin, label: Exact place, type: string }
+      - { name: link, label: Website link, type: string }
+      - { name: lat, label: Latitude, type: number, description: Leave empty to fill automatically. }
+      - { name: lng, label: Longitude, type: number, description: Leave empty to fill automatically. }

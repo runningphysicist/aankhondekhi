@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aankhon Dekhi — Vikash Mittal</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('aankhon-theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = savedTheme === 'dark' || savedTheme === 'light'
+        ? savedTheme
+        : prefersDark ? 'dark' : 'light';
+    } catch (error) {
+      console.error('Could not read the saved appearance preference.', error);
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: 'rgb(var(--paper) / <alpha-value>)',
+            sand: 'rgb(var(--sand) / <alpha-value>)',
+            surface: 'rgb(var(--surface) / <alpha-value>)',
+            rule: 'rgb(var(--rule) / <alpha-value>)',
+            ink: 'rgb(var(--ink) / <alpha-value>)',
+            muted: 'rgb(var(--muted) / <alpha-value>)',
+            tealDeep: 'rgb(var(--tealDeep) / <alpha-value>)',
+            tealTint: 'rgb(var(--tealTint) / <alpha-value>)',
+            coral: 'rgb(var(--coral) / <alpha-value>)',
+            coralTint: 'rgb(var(--coralTint) / <alpha-value>)',
+            saffron: 'rgb(var(--saffron) / <alpha-value>)',
+            amberTint: 'rgb(var(--amberTint) / <alpha-value>)',
+            indigoSlate: 'rgb(var(--indigoSlate) / <alpha-value>)',
+            indigoTint: 'rgb(var(--indigoTint) / <alpha-value>)',
+          },
+          fontFamily: {
+            serif: ['"Source Serif 4"', 'Georgia', '"Noto Sans Devanagari"', 'serif'],
+            sans: ['"IBM Plex Sans"', '"Noto Sans Devanagari"', 'system-ui', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          borderRadius: { xl: '6px', '2xl': '8px' },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: 251 249 245;
+      --sand: 243 239 230;
+      --surface: 255 255 255;
+      --rule: 226 219 208;
+      --ink: 31 36 33;
+      --muted: 90 98 93;
+      --tealDeep: 20 107 112;
+      --tealTint: 232 243 242;
+      --coral: 209 91 52;
+      --coralTint: 253 239 232;
+      --saffron: 217 146 38;
+      --amberTint: 253 246 231;
+      --indigoSlate: 59 91 146;
+      --indigoTint: 238 241 248;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --paper: 10 11 11;
+      --sand: 29 32 31;
+      --surface: 19 21 20;
+      --rule: 46 51 49;
+      --ink: 232 236 234;
+      --muted: 156 165 160;
+      --tealDeep: 112 198 190;
+      --tealTint: 18 38 36;
+      --coral: 240 138 103;
+      --coralTint: 46 28 23;
+      --saffron: 232 183 93;
+      --amberTint: 40 31 17;
+      --indigoSlate: 160 183 229;
+      --indigoTint: 25 31 48;
+    }
+    :root[data-theme="dark"] .leaflet-tile { filter: invert(1) hue-rotate(180deg) brightness(.9) contrast(.9); }
+    :root[data-theme="dark"] .leaflet-container { background: rgb(var(--paper)); }
+    :root[data-theme="dark"] :is(.leaflet-popup-content-wrapper, .leaflet-popup-tip, .leaflet-bar a, .leaflet-control-attribution) { background: rgb(var(--surface)); color: rgb(var(--ink)); }
+    html { background: rgb(var(--paper)); color: rgb(var(--ink)); scroll-behavior: smooth; }
+    body { background: rgb(var(--paper)); color: rgb(var(--ink)); font-family: 'IBM Plex Sans', 'Noto Sans Devanagari', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    .page-view { display: none; animation: pageFade .24s cubic-bezier(.22,1,.36,1); }
+    .page-view.active { display: block; }
+    @keyframes pageFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .nav-item { position: relative; transition: color .18s ease; }
+    .nav-item::after { content: ''; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; border-radius: 9999px; background: rgb(var(--tealDeep)); transform: scaleX(0); transition: transform .2s ease; }
+    .nav-item.active { color: rgb(var(--tealDeep)); font-weight: 600; }
+    .nav-item.active::after { transform: scaleX(1); }
+    .card { background: rgb(var(--surface)); border: 1px solid rgb(var(--rule) / .65); transition: border-color .2s, box-shadow .2s, transform .2s; }
+    .card:hover { border-color: rgba(20,107,112,.55); box-shadow: 0 8px 20px -16px rgba(31,36,33,.28); transform: translateY(-2px); }
+    #travelMap { height: 420px; border: 1px solid rgb(var(--rule)); z-index: 1; }
+    .image-modal { display: none; position: fixed; inset: 0; z-index: 60; background: rgba(10, 14, 12, .92); padding: 1.25rem; align-items: center; justify-content: center; }
+    .image-modal.open { display: flex; }
+    .image-modal img { max-width: min(1200px, 94vw); max-height: 86vh; object-fit: contain; border-radius: 12px; box-shadow: 0 24px 80px rgba(0,0,0,.35); }
+    .summary-shell { border: 1px solid rgb(var(--rule)); border-radius: 10px; overflow: hidden; background: linear-gradient(135deg, rgb(var(--tealTint)), rgb(var(--surface)) 58%, rgb(var(--amberTint))); }
+    .summary-stat { position: relative; min-height: 132px; overflow: hidden; border: 1px solid rgb(var(--rule)); border-radius: 8px; background: rgb(var(--surface)); }
+    .summary-stat::after { content: ''; position: absolute; right: -18px; bottom: -26px; width: 76px; height: 76px; border-radius: 50%; background: rgb(var(--tealTint)); }
+    .summary-panel { border: 1px solid rgb(var(--rule)); border-radius: 8px; background: rgb(var(--surface)); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-rule">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#about" onclick="navigate('about'); return false;" class="flex items-center gap-2.5 shrink-0 group">
+        <img src="assets/profile.jpg" alt="" class="w-9 h-9 rounded-full object-cover ring-1 ring-rule" />
+        <div>
+          <div class="font-serif text-[17px] font-semibold leading-tight">Aankhon Dekhi</div>
+          <div class="text-[10px] uppercase tracking-[0.18em] text-muted">Vikash Mittal</div>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-[13.5px] font-medium text-muted" aria-label="Primary Navigation">
+        <a href="#about" data-route="about" onclick="navigate('about'); return false;" class="nav-item hover:text-ink py-1"><i class="fa-solid fa-user mr-1.5 text-tealDeep"></i>About Me</a>
+        <a href="#travel" data-route="travel" onclick="navigate('travel'); return false;" class="nav-item hover:text-ink py-1"><i class="fa-solid fa-plane-departure mr-1.5 text-coral"></i>Travel</a>
+        <a href="#books" data-route="books" onclick="navigate('books'); return false;" class="nav-item hover:text-ink py-1"><i class="fa-solid fa-book-open mr-1.5 text-saffron"></i>Books</a>
+        <a href="#cinemaghar" data-route="cinemaghar" onclick="navigate('cinemaghar'); return false;" class="nav-item hover:text-ink py-1"><i class="fa-solid fa-clapperboard mr-1.5 text-indigoSlate"></i>Cinemaghar</a>
+        <a href="#running" data-route="running" onclick="navigate('running'); return false;" class="nav-item hover:text-ink py-1"><i class="fa-solid fa-person-running mr-1.5 text-tealDeep"></i>Running</a>
+        <a href="#interesting" data-route="interesting" onclick="navigate('interesting'); return false;" class="nav-item hover:text-ink py-1"><i class="fa-solid fa-lightbulb mr-1.5 text-saffron"></i>Interesting Things</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="themeLightBtn" type="button" onclick="setTheme('light')" class="w-8 h-8 rounded-full border border-rule text-xs" aria-label="Light mode"><i class="fa-solid fa-sun"></i></button>
+        <button id="themeDarkBtn" type="button" onclick="setTheme('dark')" class="w-8 h-8 rounded-full border border-rule text-xs" aria-label="Dark mode"><i class="fa-solid fa-moon"></i></button>
+        <button type="button" onclick="toggleMobileNav()" class="lg:hidden w-9 h-9 rounded-full border border-rule" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="hidden lg:hidden border-t border-rule px-4 py-3 bg-paper">
+      <div class="max-w-6xl mx-auto grid grid-cols-2 gap-3 text-sm">
+        <a href="#about" onclick="navigate('about'); return false;"><i class="fa-solid fa-user w-6 text-tealDeep"></i>About Me</a>
+        <a href="#travel" onclick="navigate('travel'); return false;"><i class="fa-solid fa-plane-departure w-6 text-coral"></i>Travel</a>
+        <a href="#books" onclick="navigate('books'); return false;"><i class="fa-solid fa-book-open w-6 text-saffron"></i>Books</a>
+        <a href="#cinemaghar" onclick="navigate('cinemaghar'); return false;"><i class="fa-solid fa-clapperboard w-6 text-indigoSlate"></i>Cinemaghar</a>
+        <a href="#running" onclick="navigate('running'); return false;"><i class="fa-solid fa-person-running w-6 text-tealDeep"></i>Running</a>
+        <a href="#interesting" onclick="navigate('interesting'); return false;"><i class="fa-solid fa-lightbulb w-6 text-saffron"></i>Interesting Things</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 flex-1 w-full">
+    <section id="view-about" class="page-view active">
+      <div id="aboutContent"></div>
+    </section>
+
+    <section id="view-travel" class="page-view space-y-8">
+      <header class="max-w-3xl">
+        <p class="font-mono text-xs uppercase tracking-[0.18em] text-coral">Field notes</p>
+        <h1 class="mt-3 font-serif text-4xl sm:text-5xl font-semibold">Travel</h1>
+        <p class="mt-4 text-base sm:text-lg leading-relaxed text-muted">I love traveling around the world, meeting new people from different cultures, and trying different cuisines. This is a growing record of places visited and routes worth remembering.</p>
+      </header>
+      <div id="travelMap" class="rounded-2xl overflow-hidden"></div>
+      <div id="travelContent"></div>
+    </section>
+
+    <section id="view-trip" class="page-view">
+      <article id="tripContent" class="max-w-3xl mx-auto"></article>
+    </section>
+
+    <section id="view-books" class="page-view space-y-8">
+      <header class="max-w-3xl">
+        <p class="font-mono text-xs uppercase tracking-[0.18em] text-saffron">Kitabghar</p>
+        <h1 class="mt-3 font-serif text-4xl sm:text-5xl font-semibold">Books</h1>
+        <p class="mt-4 text-base sm:text-lg leading-relaxed text-muted">A personal bookshelf spanning fiction, philosophy, science, history, and poetry.</p>
+      </header>
+      <div id="booksContent"></div>
+    </section>
+
+    <section id="view-cinemaghar" class="page-view space-y-8">
+      <header class="max-w-3xl">
+        <p class="font-mono text-xs uppercase tracking-[0.18em] text-coral">Cinemaghar</p>
+        <h1 class="mt-3 font-serif text-4xl sm:text-5xl font-semibold">Movies & television</h1>
+        <p class="mt-4 text-base sm:text-lg leading-relaxed text-muted">Films and series watched recently, collected with language, genre, date, and a personal rating.</p>
+      </header>
+      <div id="cinemagharContent"></div>
+    </section>
+
+    <section id="view-running" class="page-view space-y-8">
+      <header class="max-w-3xl">
+        <p class="font-mono text-xs uppercase tracking-[0.18em] text-tealDeep">Running log</p>
+        <h1 class="mt-3 font-serif text-4xl sm:text-5xl font-semibold">Running</h1>
+      </header>
+      <div id="runningContent"></div>
+    </section>
+
+    <section id="view-interesting" class="page-view space-y-8">
+      <header class="max-w-3xl">
+        <p class="font-mono text-xs uppercase tracking-[0.18em] text-indigoSlate">Curiosity archive</p>
+        <h1 class="mt-3 font-serif text-4xl sm:text-5xl font-semibold">Interesting Things</h1>
+        <p class="mt-4 text-base sm:text-lg leading-relaxed text-muted">News, essays, courses, songs, videos, podcasts, websites, and other useful things worth keeping.</p>
+      </header>
+      <div id="interestingContent"></div>
+    </section>
+  </main>
+
+  <div id="imageModal" class="image-modal" role="dialog" aria-modal="true" aria-label="Expanded image" onclick="closeImageModal(event)">
+    <button type="button" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 text-white text-xl" aria-label="Close" onclick="closeImageModal(event)">&times;</button>
+    <img id="expandedImage" src="" alt="" />
+  </div>
+
+  <footer class="border-t border-rule">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-sm text-muted">
+      <span>Vikash Mittal · Aankhon Dekhi</span>
+      <a href="https://runningphysicist.github.io/" class="hover:text-tealDeep">Academic website <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-[10px]"></i></a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="about.js"></script>
+  <script src="travel.js"></script>
+  <script src="books.js"></script>
+  <script src="cinemaghar.js"></script>
+  <script src="running.js"></script>
+  <script src="interesting.js"></script>
+  <script>
+    function setTheme(theme) {
+      document.documentElement.dataset.theme = theme;
+      localStorage.setItem('aankhon-theme', theme);
+      document.getElementById('themeLightBtn').classList.toggle('bg-tealDeep', theme === 'light');
+      document.getElementById('themeLightBtn').classList.toggle('text-paper', theme === 'light');
+      document.getElementById('themeDarkBtn').classList.toggle('bg-tealDeep', theme === 'dark');
+      document.getElementById('themeDarkBtn').classList.toggle('text-paper', theme === 'dark');
+    }
+
+    let currentView = '';
+    let travelScrollY = 0;
+
+    function navigate(route) {
+      if (location.hash === `#${route}`) showRoute();
+      else location.hash = route;
+    }
+
+    function showRoute() {
+      const valid = ['about', 'travel', 'books', 'cinemaghar', 'running', 'interesting'];
+      let [route, slug] = location.hash.slice(1).split('/');
+      if (!valid.includes(route)) route = 'about';
+
+      const stop = route === 'travel' && slug && window.travelStops
+        ? window.travelStops.find(item => getTripSlug(item) === slug)
+        : null;
+      const view = stop ? 'trip' : route;
+      if (currentView === 'travel' && view === 'trip') travelScrollY = window.scrollY;
+      const scrollTop = currentView === 'trip' && view === 'travel' ? travelScrollY : 0;
+      currentView = view;
+
+      if (stop) renderTripPage(stop);
+      document.title = `${stop ? stop.city : 'Aankhon Dekhi'} — Vikash Mittal`;
+      document.querySelectorAll('.page-view').forEach(el => el.classList.remove('active'));
+      document.getElementById(`view-${view}`).classList.add('active');
+      document.querySelectorAll('.nav-item').forEach(el => el.classList.toggle('active', el.dataset.route === route));
+      document.getElementById('mobileNav').classList.add('hidden');
+      closeImageModal();
+      if (view === 'travel' && window.travelMapInstance) window.travelMapInstance.invalidateSize();
+      window.scrollTo({ top: scrollTop, behavior: 'instant' });
+    }
+
+    function toggleMobileNav() {
+      document.getElementById('mobileNav').classList.toggle('hidden');
+    }
+
+    function openImageModal(src, alt) {
+      const modal = document.getElementById('imageModal');
+      const image = document.getElementById('expandedImage');
+      image.src = src;
+      image.alt = alt;
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeImageModal(event) {
+      if (event && event.target !== event.currentTarget && event.target.tagName !== 'BUTTON') return;
+      document.getElementById('imageModal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') closeImageModal();
+    });
+
+    window.addEventListener('hashchange', showRoute);
+
+    window.addEventListener('DOMContentLoaded', () => {
+      history.scrollRestoration = 'manual';
+      setTheme(document.documentElement.dataset.theme || 'light');
+      // A trip page can only be shown once the travel data has loaded.
+      renderTravel().then(showRoute);
+      renderAbout();
+      renderBooks();
+      renderCinemaghar();
+      renderRunning();
+      renderInteresting();
+      showRoute();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+originals/
+*.zip
+ExportBlock*/
+__pycache__/

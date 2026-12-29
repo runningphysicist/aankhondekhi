@@ -1,0 +1,1556 @@
+{
+  "movies": [
+    {
+      "title": "Like Someone in Love",
+      "language": "Japanese",
+      "genre": "Drama",
+      "year": "2012",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Abbas Kiarostami",
+      "watchDate": "April 14, 2026",
+      "image": "assets/cinemaghar/Like_Someone_in_Love.jpg"
+    },
+    {
+      "title": "Talvar",
+      "language": "Hindi",
+      "genre": "Crime, Drama, Mystery",
+      "year": "2015",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Meghna Gulzar",
+      "watchDate": "April 9, 2026",
+      "image": "assets/cinemaghar/Talvar.jpg"
+    },
+    {
+      "title": "Asha Jaoar Majhe",
+      "language": "Bengali",
+      "genre": "Drama",
+      "year": "2014",
+      "rating": "⭐️⭐️",
+      "director": "Aditya Vikram Sengupta",
+      "watchDate": "April 15, 2026",
+      "image": "assets/cinemaghar/Asha_Jaoar_Majhe.jpg"
+    },
+    {
+      "title": "The Talented Mr. Ripley",
+      "language": "English, Italian",
+      "genre": "Crime, Drama, Mystery",
+      "year": "1999",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Anthony Minghella",
+      "watchDate": "April 8, 2026",
+      "image": ""
+    },
+    {
+      "title": "Ramayana: The Legend of Prince Rama",
+      "language": "Hindi",
+      "genre": "Anime, Mythology, War",
+      "year": "1993",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Yugo Sako",
+      "watchDate": "April 7, 2026",
+      "image": ""
+    },
+    {
+      "title": "Vadh 2",
+      "language": "Hindi",
+      "genre": "Crime, Drama",
+      "year": "2025",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Jaspal Singh Sandhu",
+      "watchDate": "April 6, 2026",
+      "image": "assets/cinemaghar/Vadh_2.jpg"
+    },
+    {
+      "title": "The Grand Budapest Hotel",
+      "language": "English, French",
+      "genre": "Drama, Mystery",
+      "year": "2014",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Wes Anderson",
+      "watchDate": "April 3, 2026",
+      "image": "assets/cinemaghar/The_Grand_Budapest_Hotel.jpg"
+    },
+    {
+      "title": "The Great Indian Kitchen",
+      "language": "Malayalam",
+      "genre": "Drama, Family",
+      "year": "2021",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Jeo Baby",
+      "watchDate": "April 16, 2026",
+      "image": "assets/cinemaghar/The_Great_Indian_Kitchen.jpg"
+    },
+    {
+      "title": "Downfall",
+      "language": "German",
+      "genre": "Biography, Crime, History, War",
+      "year": "2004",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Oliver Hirschbiegel",
+      "watchDate": "April 18, 2026",
+      "image": "assets/cinemaghar/Downfall.jpg"
+    },
+    {
+      "title": "While We Watched",
+      "language": "English, Hindi",
+      "genre": "Documentary",
+      "year": "2022",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Vinay Shukla",
+      "watchDate": "April 20, 2026",
+      "image": "assets/cinemaghar/While_We_Watched.jpg"
+    },
+    {
+      "title": "Moonrise Kingdom",
+      "language": "English",
+      "genre": "Comedy, Drama, Romance",
+      "year": "2012",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Wes Anderson",
+      "watchDate": "March 31, 2026",
+      "image": ""
+    },
+    {
+      "title": "Toaster",
+      "language": "Hindi",
+      "genre": "Comedy, Drama",
+      "year": "2026",
+      "rating": "⭐️",
+      "director": "Vivek Daschaudary",
+      "watchDate": "April 21, 2026",
+      "image": ""
+    },
+    {
+      "title": "New Delhi Times",
+      "language": "Hindi",
+      "genre": "Corruption, Crime, Drama",
+      "year": "1986",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Gulzar",
+      "watchDate": "March 30, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Darjeeling Limited",
+      "language": "English, Hindi",
+      "genre": "Comedy, Drama, Family",
+      "year": "2007",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Wes Anderson",
+      "watchDate": "March 29, 2026",
+      "image": ""
+    },
+    {
+      "title": "Se7en",
+      "language": "English",
+      "genre": "Crime, Drama, Mystery, Psychological",
+      "year": "1995",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "David Fincher",
+      "watchDate": "April 22, 2026",
+      "image": ""
+    },
+    {
+      "title": "Dum Laga Ke Haisha",
+      "language": "Hindi",
+      "genre": "Comedy, Drama, Family",
+      "year": "2015",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Sharat Katariya",
+      "watchDate": "March 25, 2026",
+      "image": ""
+    },
+    {
+      "title": "Birdman",
+      "language": "English",
+      "genre": "Dark Comedy, Drama",
+      "year": "2014",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Alejandro G. Iñárritu",
+      "watchDate": "April 24, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Voice of Hind Rajab",
+      "language": "Arabic",
+      "genre": "DocuDrama, Tradegy, War Drama",
+      "year": "2025",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "Kaouther Ben Hania",
+      "watchDate": "April 25, 2026",
+      "image": ""
+    },
+    {
+      "title": "Kishkindha Kaandam",
+      "language": "Malayalam",
+      "genre": "Drama, Mystery, Psychological",
+      "year": "2024",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Dinjith Ayyathan",
+      "watchDate": "April 26, 2026",
+      "image": ""
+    },
+    {
+      "title": "Court",
+      "language": "English, Hindi, Marathi",
+      "genre": "Drama, Soceity",
+      "year": "2014",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Chaitanya Tamhane",
+      "watchDate": "April 27, 2026",
+      "image": ""
+    },
+    {
+      "title": "Omkara",
+      "language": "Hindi",
+      "genre": "Crime, Deceit, Drama",
+      "year": "2006",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Vishal Bhardwaj",
+      "watchDate": "March 22, 2026",
+      "image": ""
+    },
+    {
+      "title": "Paan Singh Tomar",
+      "language": "Dialect, Hindi",
+      "genre": "Drama, Soceity, Sports",
+      "year": "2010",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Tigmanshu Dhulia",
+      "watchDate": "April 29, 2026",
+      "image": ""
+    },
+    {
+      "title": "All We Imagine as Light",
+      "language": "Hindi, Malayalam",
+      "genre": "Drama",
+      "year": "2024",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Payal Kapadia",
+      "watchDate": "April 30, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Phoenician Scheme",
+      "language": "English",
+      "genre": "Dark Comedy, Thriller",
+      "year": "2025",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Wes Anderson",
+      "watchDate": "May 1, 2026",
+      "image": "assets/cinemaghar/The_Phoenician_Scheme.jpg"
+    },
+    {
+      "title": "An Insignificant Man",
+      "language": "Hindi",
+      "genre": "Documentary",
+      "year": "2016",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "Khushboo Ranka, Vinay Shukla",
+      "watchDate": "May 1, 2026",
+      "image": ""
+    },
+    {
+      "title": "De Dana Dan",
+      "language": "Hindi",
+      "genre": "Bhakchodi, Comedy",
+      "year": "2009",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Priyadarshan",
+      "watchDate": "May 2, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Father",
+      "language": "English",
+      "genre": "Drama, Psychological",
+      "year": "2020",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Florian Zeller",
+      "watchDate": "May 1, 2026",
+      "image": ""
+    },
+    {
+      "title": "Baaton Baaton Mein",
+      "language": "Hindi",
+      "genre": "Drama, Romance",
+      "year": "1979",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Basu Chatterjee",
+      "watchDate": "May 3, 2026",
+      "image": ""
+    },
+    {
+      "title": "Kaithi",
+      "language": "Tamil",
+      "genre": "Action, Crime, Thriller",
+      "year": "2019",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Lokesh Kanagaraj",
+      "watchDate": "May 4, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Cell",
+      "language": "English",
+      "genre": "Horror, Psychological, Science-Fiction",
+      "year": "2000",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Tarsem Singh",
+      "watchDate": "May 5, 2026",
+      "image": ""
+    },
+    {
+      "title": "Pather Panchali",
+      "language": "Bengali",
+      "genre": "Drama",
+      "year": "1955",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Satyajit Ray",
+      "watchDate": "May 8, 2026",
+      "image": ""
+    },
+    {
+      "title": "Ship of Thesus",
+      "language": "English, Hindi",
+      "genre": "Philosophical",
+      "year": "2012",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "Anand Gandhi",
+      "watchDate": "May 8, 2026",
+      "image": ""
+    },
+    {
+      "title": "Tanu Weds Manu",
+      "language": "Hindi",
+      "genre": "Comedy, Drama, Romance",
+      "year": "2011",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Aanand L. Rai",
+      "watchDate": "May 9, 2026",
+      "image": ""
+    },
+    {
+      "title": "Queen",
+      "language": "Hindi",
+      "genre": "Comedy, Drama",
+      "year": "2013",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Vikas Bahl",
+      "watchDate": "May 11, 2026",
+      "image": ""
+    },
+    {
+      "title": "National Theatre Live: Fleabag",
+      "language": "English",
+      "genre": "Drama, Monologue",
+      "year": "2019",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "Vicky Jones",
+      "watchDate": "May 14, 2026",
+      "image": ""
+    },
+    {
+      "title": "In the Mood For Love",
+      "language": "Cantonese",
+      "genre": "Drama, Romance",
+      "year": "2000",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "Wong Kar-Wai",
+      "watchDate": "May 15, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Drama",
+      "language": "English",
+      "genre": "Dark, Drama, Romance",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Kristoffer Borgli",
+      "watchDate": "May 16, 2026",
+      "image": ""
+    },
+    {
+      "title": "Oye Oye Lucky Oye!",
+      "language": "Hindi, Punjabi",
+      "genre": "Comedy, Drama",
+      "year": "2008",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Dibakar Banerjee",
+      "watchDate": "May 17, 2026",
+      "image": ""
+    },
+    {
+      "title": "Killers of the Flower Moon",
+      "language": "English",
+      "genre": "Drama",
+      "year": "2023",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Martin Scorsese",
+      "watchDate": "May 19, 2026",
+      "image": ""
+    },
+    {
+      "title": "Jugnuma: The Fable",
+      "language": "English, Hindi",
+      "genre": "Drama, Psychological",
+      "year": "2024",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Raam Reddy",
+      "watchDate": "May 20, 2026",
+      "image": ""
+    },
+    {
+      "title": "Hey Ram",
+      "language": "Bengali, English, Hindi, Tamil",
+      "genre": "Crime, Drama, History",
+      "year": "2000",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Kamal Haasan",
+      "watchDate": "May 21, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Namesake",
+      "language": "Bengali, English",
+      "genre": "Drama, Family",
+      "year": "2006",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Mira Nair",
+      "watchDate": "May 22, 2026",
+      "image": ""
+    },
+    {
+      "title": "Maqbool",
+      "language": "Hindi",
+      "genre": "Crime, Drama",
+      "year": "2003",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "Vishal Bhardwaj",
+      "watchDate": "May 23, 2026",
+      "image": ""
+    },
+    {
+      "title": "Hungama",
+      "language": "Hindi",
+      "genre": "Bhakchodi, Comedy",
+      "year": "2003",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Priyadarshan",
+      "watchDate": "May 25, 2026",
+      "image": ""
+    },
+    {
+      "title": "Ankhon Dekhi",
+      "language": "Hindi",
+      "genre": "Drama, Psychological",
+      "year": "2013",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "Rajat Kapoor",
+      "watchDate": "May 25, 2026",
+      "image": ""
+    },
+    {
+      "title": "Assi",
+      "language": "Hindi",
+      "genre": "Courtroom, Crime, Drama",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Anubhav Sinha",
+      "watchDate": "May 26, 2026",
+      "image": ""
+    },
+    {
+      "title": "Where Is the Friend's House?",
+      "language": "Persian",
+      "genre": "Drama",
+      "year": "1987",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Abbas Kiarostami",
+      "watchDate": "May 28, 2026",
+      "image": ""
+    },
+    {
+      "title": "Golmaal 3",
+      "language": "Hindi",
+      "genre": "Comedy",
+      "year": "2010",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Rohit Shetty",
+      "watchDate": "May 30, 2026",
+      "image": ""
+    },
+    {
+      "title": "Madgaon Express",
+      "language": "Hindi, Marathi",
+      "genre": "Comedy, Crime",
+      "year": "2024",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Kunal Khemu",
+      "watchDate": "May 31, 2026",
+      "image": ""
+    },
+    {
+      "title": "And Life Goes On",
+      "language": "Persian",
+      "genre": "Drama",
+      "year": "1992",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Abbas Kiarostami",
+      "watchDate": "June 2, 2026",
+      "image": ""
+    },
+    {
+      "title": "Through the Olive Trees",
+      "language": "Persian",
+      "genre": "Drama",
+      "year": "1994",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Abbas Kiarostami",
+      "watchDate": "June 5, 2026",
+      "image": ""
+    },
+    {
+      "title": "Maa Behen",
+      "language": "Hindi",
+      "genre": "Dark Comedy, Thriller",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Suresh Triveni",
+      "watchDate": "June 6, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Handmaiden (Ah-ga-ssi)",
+      "language": "Japanese, Korean",
+      "genre": "Dark Romance, Erotic, Psychological, Thriller",
+      "year": "2016",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Park Chan-wook",
+      "watchDate": "June 7, 2026",
+      "image": ""
+    },
+    {
+      "title": "Synecdoche, New York",
+      "language": "English",
+      "genre": "Drama, Psychological",
+      "year": "2008",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Charlie Kaufman",
+      "watchDate": "June 9, 2026",
+      "image": ""
+    },
+    {
+      "title": "Om-Dar-B-Dar",
+      "language": "Hindi",
+      "genre": "Absurd, Drama, Psychological",
+      "year": "1988",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Kamal Swaroop",
+      "watchDate": "June 9, 2026",
+      "image": ""
+    },
+    {
+      "title": "A Tale of Springtime",
+      "language": "French",
+      "genre": "Drama",
+      "year": "1990",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Éric Rohmer",
+      "watchDate": "June 11, 2026",
+      "image": ""
+    },
+    {
+      "title": "Nirvanna the Band the Show the Movie",
+      "language": "English",
+      "genre": "Comedy, Science-Fiction",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Matt Johnson",
+      "watchDate": "June 13, 2026",
+      "image": ""
+    },
+    {
+      "title": "Holy Smoke!",
+      "language": "English",
+      "genre": "Drama",
+      "year": "1999",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Jane Campion",
+      "watchDate": "June 18, 2026",
+      "image": ""
+    },
+    {
+      "title": "Good Bye Lenin!",
+      "language": "German",
+      "genre": "Drama, Psychological",
+      "year": "2003",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Wolfgang Becker",
+      "watchDate": "June 28, 2026",
+      "image": ""
+    },
+    {
+      "title": "Secretary",
+      "language": "English",
+      "genre": "Drama, Erotic, Psychological",
+      "year": "2002",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Steven Shainberg",
+      "watchDate": "June 29, 2026",
+      "image": ""
+    },
+    {
+      "title": "A Nice Indian Boy",
+      "language": "English, Hindi",
+      "genre": "Drama, Family, Romance",
+      "year": "2024",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Roshan Sethi",
+      "watchDate": "June 30, 2026",
+      "image": ""
+    },
+    {
+      "title": "Khosla Ka Ghosla",
+      "language": "Hindi",
+      "genre": "Comedy, Drama, Family",
+      "year": "2006",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "Dibakar Banerjee",
+      "watchDate": "June 30, 2026",
+      "image": ""
+    },
+    {
+      "title": "Dream Girl 2",
+      "language": "Hindi",
+      "genre": "Comedy",
+      "year": "2023",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Raaj Shaandilyaa",
+      "watchDate": "July 3, 2026",
+      "image": ""
+    },
+    {
+      "title": "Obsession",
+      "language": "English",
+      "genre": "Horror, Supernatural",
+      "year": "2025",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Curry Barker",
+      "watchDate": "July 10, 2026",
+      "image": ""
+    },
+    {
+      "title": "Aamis",
+      "language": "Assamese",
+      "genre": "Dark, Romance",
+      "year": "2019",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Bhaskar Hazarika",
+      "watchDate": "July 11, 2026",
+      "image": ""
+    },
+    {
+      "title": "Satluj/Punjab 95",
+      "language": "Hindi, Punjabi",
+      "genre": "Biography, Drama",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Honey Trehan",
+      "watchDate": "July 11, 2026",
+      "image": ""
+    },
+    {
+      "title": "Rekhachithram",
+      "language": "Malayalam",
+      "genre": "Crime, Drama, Mystery",
+      "year": "2025",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Jofin T. Chacko",
+      "watchDate": "July 12, 2026",
+      "image": ""
+    },
+    {
+      "title": "Agra",
+      "language": "Hindi",
+      "genre": "Drama, Psychological",
+      "year": "2023",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Kanu Behl",
+      "watchDate": "July 14, 2026",
+      "image": ""
+    },
+    {
+      "title": "Pati Patni Aur Woh Do",
+      "language": "Hindi",
+      "genre": "Comedy, Drama, Romance",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Mudassar Aziz",
+      "watchDate": "July 14, 2026",
+      "image": ""
+    },
+    {
+      "title": "Taste of Cherry (Ta’m-e gīlās...)",
+      "language": "Persian",
+      "genre": "Drama, Minimalist",
+      "year": "1997",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Abbas Kiarostami",
+      "watchDate": "July 17, 2026",
+      "image": ""
+    },
+    {
+      "title": "Days of Being Wild",
+      "language": "Cantonese",
+      "genre": "Drama",
+      "year": "1990",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Wong Kar-Wai",
+      "watchDate": "July 19, 2026",
+      "image": ""
+    },
+    {
+      "title": "Gulaal",
+      "language": "Hindi",
+      "genre": "Drama, Political",
+      "year": "2009",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Anurag Kashyap",
+      "watchDate": "July 21, 2026",
+      "image": ""
+    },
+    {
+      "title": "Comrades: Almost a Love Story",
+      "language": "Cantonese, Chinese",
+      "genre": "Drama, Romance",
+      "year": "1996",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Peter Chan",
+      "watchDate": "July 22, 2026",
+      "image": ""
+    },
+    {
+      "title": "Ankhon Dekhi",
+      "language": "Hindi",
+      "genre": "Drama, Psychological",
+      "year": "2013",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "Rajat Kapoor",
+      "watchDate": "July 22, 2026",
+      "image": ""
+    },
+    {
+      "title": "Nuremberg",
+      "language": "English, German",
+      "genre": "Drama, History, Psychological",
+      "year": "2025",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "James Vanderbilt",
+      "watchDate": "July 23, 2026",
+      "image": ""
+    },
+    {
+      "title": "Enola Holmes",
+      "language": "English",
+      "genre": "Detective, Mystery",
+      "year": "2020",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Harry Bradbeer",
+      "watchDate": "July 25, 2026",
+      "image": ""
+    },
+    {
+      "title": "Enola Holmes 2",
+      "language": "English",
+      "genre": "Detective, Mystery",
+      "year": "2022",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Harry Bradbeer",
+      "watchDate": "July 26, 2026",
+      "image": ""
+    },
+    {
+      "title": "Dedh Ishqiya",
+      "language": "Hindi, Urdu",
+      "genre": "Comedy, Dark",
+      "year": "2014",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Abhishek Chaubey",
+      "watchDate": "July 27, 2026",
+      "image": ""
+    },
+    {
+      "title": "Udta Punjab",
+      "language": "Hindi, Punjabi",
+      "genre": "Crime, Drama",
+      "year": "2016",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Abhishek Chaubey",
+      "watchDate": "July 30, 2026",
+      "image": ""
+    },
+    {
+      "title": "Enola Holmes 3",
+      "language": "English",
+      "genre": "Detective, Mystery",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Philip Barantini",
+      "watchDate": "July 31, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Piano",
+      "language": "English, Maori",
+      "genre": "Drama, Romance",
+      "year": "1993",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Jane Campion",
+      "watchDate": "August 2, 2026",
+      "image": ""
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "language": "English",
+      "genre": "Action, Marvel, Superhero",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Destin Daniel Cretton",
+      "watchDate": "August 5, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Curious Case of Benjamin Button",
+      "language": "English",
+      "genre": "Drama, Fantasy",
+      "year": "2008",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "David Fincher",
+      "watchDate": "August 4, 2026",
+      "image": ""
+    },
+    {
+      "title": "RK/R Kay",
+      "language": "Hindi, Urdu",
+      "genre": "Comedy, Drama, Philosophical",
+      "year": "2021",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Rajat Kapoor",
+      "watchDate": "August 6, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "language": "English",
+      "genre": "Fantasy",
+      "year": "2001",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Peter Jackson",
+      "watchDate": "August 7, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Invite",
+      "language": "English, Spanish",
+      "genre": "Comedy, Philosophical",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Olivia Wilde",
+      "watchDate": "August 8, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Lord of the Rings: The Two Towers",
+      "language": "English",
+      "genre": "Drama, Fantasy",
+      "year": "2002",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Peter Jackson",
+      "watchDate": "August 8, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Lord of the Rings: The Return of the King",
+      "language": "English",
+      "genre": "Drama, Fantasy",
+      "year": "2003",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Peter Jackson",
+      "watchDate": "August 9, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Odyssey",
+      "language": "English",
+      "genre": "Drama, Fantasy, Mythology",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Christopher Nolan",
+      "watchDate": "August 10, 2026",
+      "image": ""
+    },
+    {
+      "title": "Project Hail Mary",
+      "language": "Alien, English",
+      "genre": "Science-Fiction",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Christopher Miller, Phil Lord",
+      "watchDate": "August 12, 2026",
+      "image": ""
+    },
+    {
+      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "language": "English",
+      "genre": "Drama, Fantasy",
+      "year": "2003",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Gore Verbinski",
+      "watchDate": "August 14, 2026",
+      "image": ""
+    },
+    {
+      "title": "Main Vaapas Aaunga",
+      "language": "Hindi, Punjabi, Urdu",
+      "genre": "Drama, Romance",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Imtiaz Ali",
+      "watchDate": "August 15, 2026",
+      "image": ""
+    },
+    {
+      "title": "Kumbalangi Nights",
+      "language": "Malayalam",
+      "genre": "Drama, Family, Romance",
+      "year": "2019",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Madhu C. Narayanan",
+      "watchDate": "August 16, 2026",
+      "image": ""
+    },
+    {
+      "title": "Eat Drink Man Woman",
+      "language": "Chinese",
+      "genre": "Drama, Family",
+      "year": "1994",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Ang Lee",
+      "watchDate": "August 16, 2026",
+      "image": ""
+    },
+    {
+      "title": "Still Walking",
+      "language": "Japanese",
+      "genre": "Drama, Family",
+      "year": "2008",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Hirokazu Kore-eda",
+      "watchDate": "August 20, 2026",
+      "image": ""
+    },
+    {
+      "title": "Meiyazhagan",
+      "language": "Tamil",
+      "genre": "Companionship, Drama",
+      "year": "2024",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "C. Prem Kumar",
+      "watchDate": "August 20, 2026",
+      "image": ""
+    },
+    {
+      "title": "Aattam",
+      "language": "Malayalam",
+      "genre": "Drama, Suspense",
+      "year": "2023",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Anand Ekarshi",
+      "watchDate": "August 22, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Blue Umbrella",
+      "language": "Hindi, Pahadi",
+      "genre": "Drama",
+      "year": "2005",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Vishal Bhardwaj",
+      "watchDate": "August 23, 2026",
+      "image": ""
+    },
+    {
+      "title": "Hi Nanna",
+      "language": "Telugu",
+      "genre": "Drama, Family, Romance",
+      "year": "2023",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Shouryuv",
+      "watchDate": "August 23, 2026",
+      "image": ""
+    },
+    {
+      "title": "10 Things I Hate About You",
+      "language": "English",
+      "genre": "Comedy",
+      "year": "1999",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Gil Junger",
+      "watchDate": "August 26, 2026",
+      "image": ""
+    },
+    {
+      "title": "Journey to Italy (Viaggio in Italia)",
+      "language": "English, Italian",
+      "genre": "Drama",
+      "year": "1954",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Roberto Rossellini",
+      "watchDate": "August 29, 2026",
+      "image": ""
+    },
+    {
+      "title": "Batman: Knightfall – Part 1: Knightfall",
+      "language": "English",
+      "genre": "Animation, Crime, Mystery",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Jeff Wamester",
+      "watchDate": "August 29, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Prestige",
+      "language": "English",
+      "genre": "Psychological, Science-Fiction, Thriller",
+      "year": "2006",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Christopher Nolan",
+      "watchDate": "August 30, 2026",
+      "image": ""
+    },
+    {
+      "title": "I'm Still Here (Ainda Estou Aqui)",
+      "language": "Portuguese",
+      "genre": "Biography, Drama, Political",
+      "year": "2024",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Walter Salles",
+      "watchDate": "August 30, 2026",
+      "image": ""
+    },
+    {
+      "title": "Midnight in Paris",
+      "language": "English, French",
+      "genre": "Comedy, Fantasy",
+      "year": "2011",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Woody Allen",
+      "watchDate": "September 2, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Cook, the Thief, His Wife & Her Lover",
+      "language": "English, French",
+      "genre": "Crime, Drama, Exotic, Romance",
+      "year": "1989",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Peter Greenaway",
+      "watchDate": "September 11, 2026",
+      "image": ""
+    },
+    {
+      "title": "Troy",
+      "language": "English",
+      "genre": "Drama, Historical, Mythology",
+      "year": "2004",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Wolfgang Petersen",
+      "watchDate": "September 13, 2026",
+      "image": ""
+    },
+    {
+      "title": "Teenage Sex and Death at Camp Miasma",
+      "language": "English",
+      "genre": "Dark, Psychological, Thriller",
+      "year": "2026",
+      "rating": "⭐️⭐️",
+      "director": "Jane Schoenbrun",
+      "watchDate": "September 14, 2026",
+      "image": ""
+    },
+    {
+      "title": "Black Swan",
+      "language": "English",
+      "genre": "Psychological, Thriller",
+      "year": "2010",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Darren Aronofsky",
+      "watchDate": "September 16, 2026",
+      "image": ""
+    },
+    {
+      "title": "Marie Antoinette",
+      "language": "English, French",
+      "genre": "Drama, Historical",
+      "year": "2006",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Sofia Coppola",
+      "watchDate": "September 17, 2026",
+      "image": ""
+    },
+    {
+      "title": "Tanu Weds Manu Returns",
+      "language": "Hindi, Punjabi",
+      "genre": "Comedy, Drama, Romance",
+      "year": "2015",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Aanand L. Rai",
+      "watchDate": "September 20, 2026",
+      "image": ""
+    },
+    {
+      "title": "Lust Stories 3",
+      "language": "Hindi, Urdu",
+      "genre": "Drama, Romance, Sex",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Kiran Rao, Shakun Batra, Vikramaditya Motwane, Vishal Bhardwaj",
+      "watchDate": "September 21, 2026",
+      "image": ""
+    },
+    {
+      "title": "Paheli",
+      "language": "Hindi, Rajasthani",
+      "genre": "Fantasy, Romance",
+      "year": "2005",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Amol Palekar",
+      "watchDate": "September 22, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Summit of the Gods (Le Sommet des Dieux)",
+      "language": "French",
+      "genre": "Biography, History, Philosophical",
+      "year": "2021",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Patrick Imbert",
+      "watchDate": "September 24, 2026",
+      "image": ""
+    },
+    {
+      "title": "Ponniyin Selvan: Part 1",
+      "language": "Tamil",
+      "genre": "Fantasy, Historical, Science-Fiction",
+      "year": "2022",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Mani Ratnam",
+      "watchDate": "September 27, 2026",
+      "image": ""
+    },
+    {
+      "title": "Avengers: Endgame",
+      "language": "English",
+      "genre": "Science-Fiction, Superhero",
+      "year": "2019",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Anthony Russo, Joe Russo",
+      "watchDate": "September 28, 2026",
+      "image": ""
+    },
+    {
+      "title": "Darlings",
+      "language": "Hindi, Hindustani, Urdu",
+      "genre": "Dark Comedy, Drama",
+      "year": "2022",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Jasmeet K. Reen",
+      "watchDate": "September 29, 2026",
+      "image": ""
+    },
+    {
+      "title": "Socha Na Tha",
+      "language": "Hindi",
+      "genre": "Drama, Romance",
+      "year": "2005",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Imtiaz Ali",
+      "watchDate": "October 4, 2026",
+      "image": ""
+    },
+    {
+      "title": "Honeymoon Travels Pvt. Ltd.",
+      "language": "Hindi",
+      "genre": "Comedy, Drama",
+      "year": "2007",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Reema Kagti",
+      "watchDate": "October 2, 2026",
+      "image": ""
+    },
+    {
+      "title": "Casino Royale",
+      "language": "English",
+      "genre": "Action, Thriller",
+      "year": "2006",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Martin Campbell",
+      "watchDate": "October 5, 2026",
+      "image": ""
+    },
+    {
+      "title": "Look Back (Rukku Bakku)",
+      "language": "Japanese",
+      "genre": "Psychological",
+      "year": "2024",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Kiyotaka Oshiyama",
+      "watchDate": "October 6, 2026",
+      "image": ""
+    },
+    {
+      "title": "Love Aaj Kal",
+      "language": "Hindustani, Punjabi",
+      "genre": "Drama, Romance",
+      "year": "2009",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Imtiaz Ali",
+      "watchDate": "October 6, 2026",
+      "image": ""
+    },
+    {
+      "title": "Blade Runner",
+      "language": "English",
+      "genre": "Science-Fiction",
+      "year": "1982",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Ridley Scott",
+      "watchDate": "October 9, 2026",
+      "image": ""
+    },
+    {
+      "title": "English Vinglish",
+      "language": "English, Hindi",
+      "genre": "Comedy, Drama, Family",
+      "year": "2012",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Gauri Shinde",
+      "watchDate": "October 29, 2026",
+      "image": ""
+    },
+    {
+      "title": "Veer-Zaara",
+      "language": "Hindustani, Punjabi",
+      "genre": "Drama, Romance",
+      "year": "2004",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Yash Chopra",
+      "watchDate": "October 30, 2026",
+      "image": ""
+    },
+    {
+      "title": "Gajab Raat",
+      "language": "Hindustani",
+      "genre": "Thriller",
+      "year": "2026",
+      "rating": "⭐️⭐️",
+      "director": "Neeraj Pandey",
+      "watchDate": "October 31, 2026",
+      "image": ""
+    },
+    {
+      "title": "You Can See Everything",
+      "language": "English",
+      "genre": "Documentary",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Nathan Fielder",
+      "watchDate": "October 31, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Lost Daughter",
+      "language": "English, Italian",
+      "genre": "Drama, Psychological",
+      "year": "2021",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Maggie Gyllenhaal",
+      "watchDate": "November 1, 2026",
+      "image": ""
+    },
+    {
+      "title": "Everest: The Other Side",
+      "language": "English",
+      "genre": "Documentary",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Elizabeth Chai Vasarhelyi",
+      "watchDate": "November 2, 2026",
+      "image": ""
+    },
+    {
+      "title": "Wild Horse Nine",
+      "language": "English",
+      "genre": "Dark Comedy, Political",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Martin McDonagh",
+      "watchDate": "November 14, 2026",
+      "image": ""
+    },
+    {
+      "title": "Mirzapur",
+      "language": "Hindi, Hindustani",
+      "genre": "Crime, Drama",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Gurmmeet Singh",
+      "watchDate": "November 3, 2026",
+      "image": ""
+    },
+    {
+      "title": "Frankenstein",
+      "language": "English",
+      "genre": "Science-Fiction",
+      "year": "2025",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Guillermo del Toro",
+      "watchDate": "November 13, 2026",
+      "image": ""
+    },
+    {
+      "title": "Primetime",
+      "language": "English",
+      "genre": "Crime, Psychological, Thriller",
+      "year": "2026",
+      "rating": "⭐️⭐️",
+      "director": "Lance Oppenheim",
+      "watchDate": "November 5, 2026",
+      "image": ""
+    },
+    {
+      "title": "Ramayana: Part 1",
+      "language": "Hindi",
+      "genre": "Mythology",
+      "year": "2026",
+      "rating": "⭐️⭐️",
+      "director": "Nitesh Tiwari",
+      "watchDate": "November 8, 2026",
+      "image": ""
+    },
+    {
+      "title": "Tenzing",
+      "language": "English, Nepali",
+      "genre": "Biography",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Jennifer Peedom",
+      "watchDate": "November 16, 2026",
+      "image": ""
+    },
+    {
+      "title": "8 A.M. Metro",
+      "language": "Hindustani, Marathi",
+      "genre": "Drama",
+      "year": "2023",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Raj Rachakonda",
+      "watchDate": "November 18, 2026",
+      "image": ""
+    },
+    {
+      "title": "Druk (Another Round)",
+      "language": "Danish",
+      "genre": "Dark, Psychological",
+      "year": "2020",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Thomas Vinterberg",
+      "watchDate": "November 22, 2026",
+      "image": ""
+    },
+    {
+      "title": "Jigarthanda",
+      "language": "Tamil",
+      "genre": "Comedy, Crime",
+      "year": "2014",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Karthik Subbaraj",
+      "watchDate": "November 21, 2026",
+      "image": ""
+    },
+    {
+      "title": "Dorothy",
+      "language": "Tamil",
+      "genre": "Dark, Psychological, Romance",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Karthik Subbaraj",
+      "watchDate": "November 20, 2026",
+      "image": ""
+    },
+    {
+      "title": "The Fast and The Furious",
+      "language": "English",
+      "genre": "Action",
+      "year": "2001",
+      "rating": "⭐️⭐️⭐️",
+      "director": "Rob Cohen",
+      "watchDate": "November 20, 2026",
+      "image": ""
+    },
+    {
+      "title": "Nobody",
+      "language": "English",
+      "genre": "Action, Thriller",
+      "year": "2021",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Ilya Naishuller",
+      "watchDate": "November 26, 2026",
+      "image": ""
+    },
+    {
+      "title": "Nobody 2",
+      "language": "English",
+      "genre": "Action, Thriller",
+      "year": "2025",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Timo Tjahjanto",
+      "watchDate": "November 26, 2026",
+      "image": ""
+    },
+    {
+      "title": "A Hero (Qahremaan)",
+      "language": "Persian",
+      "genre": "Drama",
+      "year": "2021",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Asghar Farhadi",
+      "watchDate": "November 26, 2026",
+      "image": ""
+    },
+    {
+      "title": "Barfi!",
+      "language": "Bengali, Hindi, Hindustani",
+      "genre": "Drama, Romance",
+      "year": "2012",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Anurag Basu",
+      "watchDate": "November 26, 2026",
+      "image": ""
+    },
+    {
+      "title": "Good Will Hunting",
+      "language": "English",
+      "genre": "Drama",
+      "year": "1997",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Gus Van Sant",
+      "watchDate": "November 27, 2026",
+      "image": ""
+    },
+    {
+      "title": "Pati Patni Aur Woh Do",
+      "language": "Hindi",
+      "genre": "Comedy, Drama, Romance",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "Mudassar Aziz",
+      "watchDate": "November 29, 2026",
+      "image": ""
+    }
+  ],
+  "tv": [
+    {
+      "title": "Seinfeld",
+      "language": "English",
+      "genre": "Comedy, Drama, Friendship",
+      "year": "1989",
+      "rating": "⭐️⭐️⭐️",
+      "director": "",
+      "watchDate": "",
+      "image": "assets/cinemaghar/Seinfeld.jpg"
+    },
+    {
+      "title": "Ripley",
+      "language": "Italian",
+      "genre": "Crime, Mystery, Thriller",
+      "year": "2024",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "",
+      "watchDate": "",
+      "image": "assets/cinemaghar/Ripley.jpg"
+    },
+    {
+      "title": "The Adventures of LLeo",
+      "language": "Hindi",
+      "genre": "Bhakchodi",
+      "year": "2023",
+      "rating": "⭐️⭐️",
+      "director": "",
+      "watchDate": "",
+      "image": ""
+    },
+    {
+      "title": "Gram Chikitsalay",
+      "language": "Hindi",
+      "genre": "Comedy, Drama",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "",
+      "watchDate": "",
+      "image": ""
+    },
+    {
+      "title": "Made In India: A Titan Story",
+      "language": "Hindi",
+      "genre": "Biographical, Drama",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "",
+      "watchDate": "",
+      "image": ""
+    },
+    {
+      "title": "A Suitable Boy",
+      "language": "English, Hindi, Urdu",
+      "genre": "Drama",
+      "year": "2020",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "",
+      "watchDate": "",
+      "image": ""
+    },
+    {
+      "title": "Musafir Cafe",
+      "language": "Hindi",
+      "genre": "Drama, Romance, Travel",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "",
+      "watchDate": "",
+      "image": ""
+    },
+    {
+      "title": "Rooster",
+      "language": "English",
+      "genre": "Comedy, Drama",
+      "year": "2026",
+      "rating": "⭐️⭐️⭐️⭐️",
+      "director": "",
+      "watchDate": "",
+      "image": ""
+    },
+    {
+      "title": "This Is Us",
+      "language": "English",
+      "genre": "Drama, Family",
+      "year": "2002",
+      "rating": "⭐️⭐️⭐️⭐️⭐️",
+      "director": "",
+      "watchDate": "",
+      "image": ""
+    }
+  ]
+}

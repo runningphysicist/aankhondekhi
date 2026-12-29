@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+  <g stroke="#263a36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 140h172" fill="none" opacity=".35"/>
+    <path d="M18 44q18-24 46-24" fill="none" stroke-dasharray="2 9" opacity=".6"/>
+    <path d="M70 8l26 7-20 13v-10z" fill="#fff"/>
+    <!-- legs and tail -->
+    <path d="M56 112l-6 28h18l5-24zM108 114l3 26h18l-4-30z" fill="#8cc98f"/>
+    <path d="M46 108l-18 8 20 5z" fill="#8cc98f"/>
+    <!-- neck and head -->
+    <path d="M126 112q18-8 16-40l26 2q4 40-30 48z" fill="#8cc98f"/>
+    <circle cx="156" cy="66" r="24" fill="#8cc98f"/>
+    <!-- shell -->
+    <path d="M40 116q0-60 52-60t50 60z" fill="#3f8f76"/>
+    <path d="M70 62l12 24-12 20-22 2M82 86h28l10-20M110 86l12 20 18 4M70 106l-4 10M122 106l-2 10" fill="none" opacity=".55"/>
+    <path d="M38 116h106q-2 9-12 9H50q-10 0-12-9z" fill="#e8c46c"/>
+    <!-- suitcase on the shell -->
+    <path d="M80 34v-7q0-4 4-4h16q4 0 4 4v7" fill="none"/>
+    <rect x="66" y="34" width="52" height="28" rx="5" fill="#e07a4f"/>
+    <path d="M78 34v28M106 34v28" fill="none"/>
+    <circle cx="92" cy="48" r="6" fill="#ffe2a3"/>
+    <!-- hat -->
+    <path d="M138 48q2-24 20-22t16 26z" fill="#f2c14e"/>
+    <path d="M139 43q17-2 34 5" fill="none" stroke="#d15b34" stroke-width="5"/>
+    <path d="M128 46q30-6 60 10" fill="none" stroke-width="5"/>
+  </g>
+  <circle cx="152" cy="65" r="3.5" fill="#263a36"/>
+  <circle cx="170" cy="67" r="3.5" fill="#263a36"/>
+  <path d="M153 77q8 7 16 1" fill="none" stroke="#263a36" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="145" cy="75" r="4" fill="#f29b86"/>
+</svg>

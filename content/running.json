@@ -1,0 +1,101 @@
+[
+  {
+    "name": "9. SKYNET Dziesiątka Babicka",
+    "distance": "10k",
+    "location": "Stare Babice, Woj. Mazowieckie, Poland",
+    "date": "April 18, 2026",
+    "time": "47:27",
+    "status": "Done",
+    "eventLink": "https://liveds.datasport.pl/zawody_files/zawody11882.html#features"
+  },
+  {
+    "name": "Grand Prix Warszawy 2026 - \"Bieg Zająca - Poświąteczne Kabaty\"",
+    "distance": "10k",
+    "location": "Metro-Kabaty",
+    "date": "April 25, 2026",
+    "time": "47:50",
+    "status": "Done",
+    "eventLink": "https://biegi.waw.pl/"
+  },
+  {
+    "name": "ING Biegnij Warszawo 2026",
+    "distance": "10k",
+    "location": "ulica Łazienkowska 3, 00-449 Warsaw, Poland",
+    "date": "October 3, 2026",
+    "time": "46:22",
+    "status": "Done",
+    "eventLink": "https://www.biegnijwarszawo.pl/"
+  },
+  {
+    "name": "XI Bieg Pamięci Żołnierzy Grupy Kampinos AK",
+    "distance": "10k",
+    "location": "KS Partyzant Leszno",
+    "date": "May 30, 2026",
+    "time": "",
+    "status": "Done",
+    "eventLink": "https://dostartu.pl/xi-bieg-pamieci-zolnierzy-grupy-kampinos-ak-v15761"
+  },
+  {
+    "name": "48th Warsaw Marathon",
+    "distance": "42k",
+    "location": "Escape Game Warszawa Old Town",
+    "date": "September 27, 2026",
+    "time": "04:01:20",
+    "status": "Done",
+    "eventLink": "https://maratonwarszawski.com/en/"
+  },
+  {
+    "name": "35. BIEG POWSTANIA WARSZAWSKIEGO",
+    "distance": "10k",
+    "location": "plac Krasińskich 3/5, 00-207 Warsaw, Poland",
+    "date": "July 25, 2026",
+    "time": "49:24",
+    "status": "Done",
+    "eventLink": "https://biegpowstaniawarszawskiego.pl/pl/"
+  },
+  {
+    "name": "PKO Wieczorny Półmaraton Łódź 2026",
+    "distance": "21k",
+    "location": "Planetarium Ec1",
+    "date": "September 19, 2026",
+    "time": "1:42:18",
+    "status": "Done",
+    "eventLink": "https://lodzpolmaraton.pl/"
+  },
+  {
+    "name": "Bieg przez Most 2026",
+    "distance": "10k",
+    "location": "Urząd Dzielnicy Białołęka",
+    "date": "September 12, 2026",
+    "time": "46:43",
+    "status": "Done",
+    "eventLink": "https://bialoleckatriadabiegowa.pl/"
+  },
+  {
+    "name": "36. BIEG NIEPODLEGŁOŚCI",
+    "distance": "10k",
+    "location": "The Old Warsaw",
+    "date": "November 11, 2026",
+    "time": "46:49",
+    "status": "Done",
+    "eventLink": "https://biegniepodleglosci.waw.pl/pl/"
+  },
+  {
+    "name": "Täby Halvmarathon 2026",
+    "distance": "21k",
+    "location": "Näsby slott",
+    "date": "October 18, 2026",
+    "time": "1:36:35",
+    "status": "Done",
+    "eventLink": "https://www.tabyhalvmarathon.se/"
+  },
+  {
+    "name": "Hässelby Run",
+    "distance": "10k",
+    "location": "Friherregatan 85, SE-165 58 Hässelby, Sweden",
+    "date": "October 11, 2026",
+    "time": "45:30",
+    "status": "Done",
+    "eventLink": "https://www.ahotu.com/event/hasselbyloppet"
+  }
+]
